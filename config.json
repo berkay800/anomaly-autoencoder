@@ -1,0 +1,28 @@
+{
+  "selected_model": "Model C (Huber)",
+  "threshold": 0.9816608428955078,
+  "val_common_mse": 0.4474842846393585,
+  "huber_delta": 1.0,
+  "sensor_cols": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ],
+  "excluded_meta_cols": [
+    "Record_ID",
+    "Machine_ID",
+    "Is_Anomaly",
+    "Maintenance_Note",
+    "Archived_Task"
+  ],
+  "ignored_archive_ids": [
+    "A-102",
+    "A-104",
+    "A-105",
+    "A-106",
+    "A-108"
+  ]
+}
